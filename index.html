@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marwan Abdu - Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="cyber-bg"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">M.A_</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience & Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">System.out.println("Hello, World!");</p>
+            <h1 class="glitch" data-text="I'm Marwan Abdu">I'm Marwan Abdu</h1>
+            <h2 class="typing-text"><span id="typed"></span><span class="cursor">_</span></h2>
+            <p class="hero-desc">Passionate about securing digital landscapes and building robust network infrastructures.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn primary-btn"><i class="fas fa-terminal"></i> Initialize Contact</a>
+                <a href="#experience" class="btn secondary-btn"><i class="fas fa-code-branch"></i> View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <h2 class="section-title"><span>01.</span> About Protocol</h2>
+        <div class="about-container">
+            <div class="about-text glass-panel fade-in">
+                <h3>Education</h3>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>Bachelor's Degree in Cybersecurity and Networks</h4>
+                        <p class="timeline-date"><i class="fas fa-calendar-alt"></i> 06/2022 - 04/2036 | Al-Razi University</p>
+                        <p>Completed graduation project titled <strong>"Digital Forensic Analysis System Using AI"</strong>, focusing on automated forensic investigation. Intensive study on network routing, switching, and enterprise infrastructure design.</p>
+                    </div>
+                </div>
+
+                <h3 class="mt-4">Certificates & Skills</h3>
+                <div class="skills-container">
+                    <div class="skill-tag"><i class="fas fa-certificate"></i> CCNA (In Progress)</div>
+                    <div class="skill-tag"><i class="fas fa-network-wired"></i> Routing & Switching</div>
+                    <div class="skill-tag"><i class="fas fa-shield-alt"></i> Digital Forensics</div>
+                    <div class="skill-tag"><i class="fab fa-python"></i> Python / FastAPI</div>
+                    <div class="skill-tag"><i class="fas fa-mobile-alt"></i> Flutter</div>
+                    <div class="skill-tag"><i class="fas fa-database"></i> SQLite</div>
+                </div>
+
+                <h3 class="mt-4">Languages</h3>
+                <div class="languages">
+                    <span><i class="fas fa-language"></i> Arabic (Native/Basic)</span>
+                    <span><i class="fas fa-language"></i> English (Intermediate)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience section-padding">
+        <h2 class="section-title"><span>02.</span> Experience & Executables</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card glass-panel fade-in">
+                <div class="project-header">
+                    <i class="fas fa-mobile-alt project-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Mobile Security Application Developer</h3>
+                <p class="project-date">04/2026 - 05/2026 | Personal Project</p>
+                <p class="project-desc">Built a secure mobile file encryption application using Flutter. Implemented secure data handling, file system protection, and integrated local biometric authentication models to ensure high-level user privacy.</p>
+                <div class="project-tech">
+                    <span>Flutter</span>
+                    <span>Encryption</span>
+                    <span>Biometrics</span>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel fade-in" style="transition-delay: 0.2s;">
+                <div class="project-header">
+                    <i class="fas fa-search-dollar project-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>AI & Cybersecurity Project Developer</h3>
+                <p class="project-date">01/2026 - 04/2026 | Graduation Project</p>
+                <p class="project-desc">Designed and developed a digital forensic analysis system using Python and FastAPI. Built a clean backend architecture and integrated SQLite for data management to simplify automated forensic data tracking.</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>SQLite</span>
+                    <span>AI</span>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel fade-in" style="transition-delay: 0.4s;">
+                <div class="project-header">
+                    <i class="fas fa-network-wired project-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Network Simulation & Infrastructure</h3>
+                <p class="project-date">10/2025 - 01/2026 | Academic Lab Projects</p>
+                <p class="project-desc">Simulated network infrastructures using Cisco Packet Tracer. Configured routers, switches, and implemented VLANs to optimize traffic flow and ensure secure network connectivity.</p>
+                <div class="project-tech">
+                    <span>Cisco Packet Tracer</span>
+                    <span>VLANs</span>
+                    <span>Routing</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <h2 class="section-title"><span>03.</span> Establish Connection</h2>
+        <div class="contact-container glass-panel fade-in">
+            <p class="contact-msg">My inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            
+            <div class="contact-info">
+                <a href="mailto:marwan.2025.abdu@gmail.com" class="contact-item">
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                    <span>marwan.2025.abdu@gmail.com</span>
+                </a>
+                
+                <a href="tel:+966549895221" class="contact-item">
+                    <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                    <span>+966 54 989 5221</span>
+                </a>
+
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                    <span>Jeddah, Saudi Arabia</span>
+                </div>
+            </div>
+
+            <a href="mailto:marwan.2025.abdu@gmail.com" class="btn primary-btn mt-4">Say Hello</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed & Built by Marwan Abdu</p>
+        <p class="terminal-text">> System out: Connection terminated successfully.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
